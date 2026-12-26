@@ -1,4 +1,6 @@
 # ⚡ GENPHANTOMX ⚡
+
+**GPX公式サイト / Official website:** [genphantomx.com](https://genphantomx.com/)
 ## 〜 絶対支配の特異点 〜
 ### 会長GPXレーベル 絶対神殿システム
 
